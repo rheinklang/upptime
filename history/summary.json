@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "82.49%",
-    "time": 703,
-    "timeDay": 62,
-    "timeWeek": 41,
+    "time": 702,
+    "timeDay": 132,
+    "timeWeek": 56,
     "timeMonth": 55,
-    "timeYear": 692,
+    "timeYear": 691,
     "dailyMinutesDown": {
       "2026-05-08": 123,
       "2026-05-16": 66,
@@ -140,8 +140,8 @@
     "uptimeMonth": "98.10%",
     "uptimeYear": "99.69%",
     "time": 855,
-    "timeDay": 692,
-    "timeWeek": 904,
+    "timeDay": 984,
+    "timeWeek": 938,
     "timeMonth": 972,
     "timeYear": 878,
     "dailyMinutesDown": {
@@ -169,10 +169,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.89%",
-    "time": 605,
-    "timeDay": 535,
-    "timeWeek": 627,
-    "timeMonth": 634,
+    "time": 604,
+    "timeDay": 402,
+    "timeWeek": 549,
+    "timeMonth": 620,
     "timeYear": 604,
     "dailyMinutesDown": {
       "2026-05-17": 59,
@@ -241,7 +241,7 @@
     "icon": "https://assets.akaunting.com/site/img/logo/akaunting-logo.ico",
     "slug": "accounting",
     "status": "down",
-    "uptime": "39.70%",
+    "uptime": "39.67%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -252,7 +252,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 931,
+      "2026-12-02": 1267,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -615,8 +616,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -625,18 +625,19 @@
     "icon": "https://kanboard.rheinklang.events/assets/img/favicon.png",
     "slug": "kanboard",
     "status": "down",
-    "uptime": "56.40%",
+    "uptime": "56.34%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 882,
-    "timeDay": 47,
-    "timeWeek": 40,
-    "timeMonth": 53,
-    "timeYear": 720,
+    "time": 881,
+    "timeDay": 121,
+    "timeWeek": 52,
+    "timeMonth": 54,
+    "timeYear": 719,
     "dailyMinutesDown": {
-      "2026-12-01": 931,
+      "2026-12-02": 1267,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -999,8 +1000,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   }
 ]
